@@ -19,6 +19,9 @@
                     style="aspect-ratio: 30/9;object-fit: contain;"
                     src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-example-preferred_2x.png"></a>
         </div>
+        <p class="lien-apk">
+            <a :href="apkUrl" target="_blank" rel="noopener" download>Télécharger l'APK Android</a>
+        </p>
     </div>
     <form class="box" @submit.prevent="connexion">
         <h2 class="title">Version Web</h2>
@@ -48,6 +51,8 @@
 import { reactive } from 'vue';
 import HTTP from '@/services/http';
 
+const apkUrl = `https://tools.coworking-metz.fr/app/app-coworking-metz.apk?${Date.now()}`;
+
 const state = reactive({
     isLoggingIn: false,
 });
@@ -72,5 +77,15 @@ const state = reactive({
 .liens-app img {
     width: 100%;
     object-fit: cover;
+}
+.lien-apk {
+    text-align: center;
+    font-size: 0.85em;
+    margin-top: -0.5em;
+}
+
+.lien-apk a {
+    text-decoration: underline;
+    opacity: 0.7;
 }
 </style>
