@@ -68,10 +68,13 @@
                 <span>Se déconnecter</span>
             </button>
         </section>
+
+        <AppStoresCard />
     </main>
 </template>
 
 <script setup>
+import AppStoresCard from '@/components/AppStoresCard.vue';
 import OnboardingParagraph from '@/components/OnboardingParagraph.vue';
 import ParkingCard from '@/components/ParkingCard.vue';
 import PlanCard from '@/components/PlanCard.vue';
